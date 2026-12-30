@@ -1,0 +1,122 @@
+[
+  {
+    "timestamp": "2026-12-30T08:12:37.347614",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "FAIL",
+        "detail": "Folder not found: C:/Users//Downloads"
+      },
+      {
+        "name": "Large File Check",
+        "status": "FAIL",
+        "detail": "Folder not found: C:/Users//Downloads"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:12:58.121313",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:14:35.324889",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:15:28.207750",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "FAIL",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:16:20.046372",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:36:39.180003",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.46%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  }
+]
