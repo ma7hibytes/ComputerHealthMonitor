@@ -1,5 +1,7 @@
 import os
 import shutil
+import requests
+import time
 # Parent Class
 class Check:
     def __init__(self, name):
@@ -108,3 +110,73 @@ class LargeFileCheck(Check):
             "status": status,
             "detail": f"Large files found: {len(large_files)}"
         }
+
+# 4. Website Monitoring Check
+class WebsiteCheck(Check):
+    def __init__(self, url):
+        super().__init__(f"Website Check: {url}")
+        self.url = url
+
+    def run(self):
+        try:
+            start_time = time.perf_counter()
+
+            response = requests.get(
+                self.url,
+                timeout=5
+            )
+
+            response_time = (time.perf_counter() - start_time) * 1000
+
+            status_code = response.status_code
+
+            if 200 <= status_code < 300:
+                if response_time > 3000:
+                    status = "WARN"
+                    detail = f"Slow response: {response_time:.2f} ms"
+                else:
+                    status = "OK"
+                    detail = f"Website working: {response_time:.2f} ms"
+
+            else:
+                status = "FAIL"
+                detail = f"HTTP Error: {status_code}"
+
+            return {
+                "name": self.name,
+                "status": status,
+                "detail": detail,
+                "url": self.url,
+                "status_code": status_code,
+                "response_ms": round(response_time, 2)
+            }
+
+        except requests.exceptions.Timeout:
+            return {
+                "name": self.name,
+                "status": "FAIL",
+                "detail": "Request timed out",
+                "url": self.url,
+                "status_code": None,
+                "response_ms": None
+            }
+
+        except requests.exceptions.ConnectionError:
+            return {
+                "name": self.name,
+                "status": "FAIL",
+                "detail": "Connection failed. Check internet or website URL.",
+                "url": self.url,
+                "status_code": None,
+                "response_ms": None
+            }
+
+        except requests.exceptions.RequestException as e:
+            return {
+                "name": self.name,
+                "status": "FAIL",
+                "detail": f"Request error: {e}",
+                "url": self.url,
+                "status_code": None,
+                "response_ms": None
+            }

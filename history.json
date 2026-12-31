@@ -118,5 +118,357 @@
         "detail": "Large files found: 9"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-30T08:48:44.670750",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.45%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:48:59.078249",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.45%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T08:50:36.851708",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.45%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T19:52:28.117988",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.23%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T20:16:09.391335",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.18%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      },
+      {
+        "name": "Website Check: https://google.com",
+        "status": "OK",
+        "detail": "Website working: 2429.71 ms",
+        "url": "https://google.com",
+        "status_code": 200,
+        "response_ms": 2429.71
+      },
+      {
+        "name": "Website Check: https://github.com",
+        "status": "OK",
+        "detail": "Website working: 1394.75 ms",
+        "url": "https://github.com",
+        "status_code": 200,
+        "response_ms": 1394.75
+      },
+      {
+        "name": "Website Check: https://example.com",
+        "status": "OK",
+        "detail": "Website working: 775.57 ms",
+        "url": "https://example.com",
+        "status_code": 200,
+        "response_ms": 775.57
+      },
+      {
+        "name": "Website Check: https://youtube.com",
+        "status": "OK",
+        "detail": "Website working: 2079.22 ms",
+        "url": "https://youtube.com",
+        "status_code": 200,
+        "response_ms": 2079.22
+      },
+      {
+        "name": "Website Check: https://www.wikipedia.org",
+        "status": "FAIL",
+        "detail": "HTTP Error: 403",
+        "url": "https://www.wikipedia.org",
+        "status_code": 403,
+        "response_ms": 956.3
+      },
+      {
+        "name": "Website Check: https://this-website-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "Connection failed. Check internet or website URL.",
+        "url": "https://this-website-does-not-exist-12345.com",
+        "status_code": null,
+        "response_ms": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T20:20:09.050065",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.18%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      },
+      {
+        "name": "Website Check: https://google.com",
+        "status": "WARN",
+        "detail": "Slow response: 3654.49 ms",
+        "url": "https://google.com",
+        "status_code": 200,
+        "response_ms": 3654.49
+      },
+      {
+        "name": "Website Check: https://github.com",
+        "status": "OK",
+        "detail": "Website working: 2070.94 ms",
+        "url": "https://github.com",
+        "status_code": 200,
+        "response_ms": 2070.94
+      },
+      {
+        "name": "Website Check: https://example.com",
+        "status": "OK",
+        "detail": "Website working: 674.13 ms",
+        "url": "https://example.com",
+        "status_code": 200,
+        "response_ms": 674.13
+      },
+      {
+        "name": "Website Check: https://youtube.com",
+        "status": "OK",
+        "detail": "Website working: 1743.33 ms",
+        "url": "https://youtube.com",
+        "status_code": 200,
+        "response_ms": 1743.33
+      },
+      {
+        "name": "Website Check: https://www.wikipedia.org",
+        "status": "FAIL",
+        "detail": "HTTP Error: 403",
+        "url": "https://www.wikipedia.org",
+        "status_code": 403,
+        "response_ms": 957.97
+      },
+      {
+        "name": "Website Check: https://this-website-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "Connection failed. Check internet or website URL.",
+        "url": "https://this-website-does-not-exist-12345.com",
+        "status_code": null,
+        "response_ms": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T20:26:55.833541",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.18%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      },
+      {
+        "name": "Website Check: https://google.com",
+        "status": "OK",
+        "detail": "Website working: 2530.25 ms",
+        "url": "https://google.com",
+        "status_code": 200,
+        "response_ms": 2530.25
+      },
+      {
+        "name": "Website Check: https://github.com",
+        "status": "OK",
+        "detail": "Website working: 1427.24 ms",
+        "url": "https://github.com",
+        "status_code": 200,
+        "response_ms": 1427.24
+      },
+      {
+        "name": "Website Check: https://example.com",
+        "status": "OK",
+        "detail": "Website working: 1047.54 ms",
+        "url": "https://example.com",
+        "status_code": 200,
+        "response_ms": 1047.54
+      },
+      {
+        "name": "Website Check: https://youtube.com",
+        "status": "OK",
+        "detail": "Website working: 1818.71 ms",
+        "url": "https://youtube.com",
+        "status_code": 200,
+        "response_ms": 1818.71
+      },
+      {
+        "name": "Website Check: https://www.wikipedia.org",
+        "status": "FAIL",
+        "detail": "HTTP Error: 403",
+        "url": "https://www.wikipedia.org",
+        "status_code": 403,
+        "response_ms": 767.67
+      },
+      {
+        "name": "Website Check: https://this-website-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "Connection failed. Check internet or website URL.",
+        "url": "https://this-website-does-not-exist-12345.com",
+        "status_code": null,
+        "response_ms": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31T20:27:07.041334",
+    "results": [
+      {
+        "name": "Disk Space Check",
+        "status": "OK",
+        "detail": "Free disk space: 70.18%"
+      },
+      {
+        "name": "Folder Size Check",
+        "status": "WARN",
+        "detail": "Folder size: 3575.51 MB"
+      },
+      {
+        "name": "Large File Check",
+        "status": "WARN",
+        "detail": "Large files found: 9"
+      },
+      {
+        "name": "Website Check: https://google.com",
+        "status": "OK",
+        "detail": "Website working: 2106.52 ms",
+        "url": "https://google.com",
+        "status_code": 200,
+        "response_ms": 2106.52
+      },
+      {
+        "name": "Website Check: https://github.com",
+        "status": "OK",
+        "detail": "Website working: 1324.88 ms",
+        "url": "https://github.com",
+        "status_code": 200,
+        "response_ms": 1324.88
+      },
+      {
+        "name": "Website Check: https://example.com",
+        "status": "OK",
+        "detail": "Website working: 827.59 ms",
+        "url": "https://example.com",
+        "status_code": 200,
+        "response_ms": 827.59
+      },
+      {
+        "name": "Website Check: https://youtube.com",
+        "status": "OK",
+        "detail": "Website working: 1695.77 ms",
+        "url": "https://youtube.com",
+        "status_code": 200,
+        "response_ms": 1695.77
+      },
+      {
+        "name": "Website Check: https://www.wikipedia.org",
+        "status": "FAIL",
+        "detail": "HTTP Error: 403",
+        "url": "https://www.wikipedia.org",
+        "status_code": 403,
+        "response_ms": 814.12
+      },
+      {
+        "name": "Website Check: https://this-website-does-not-exist-12345.com",
+        "status": "FAIL",
+        "detail": "Connection failed. Check internet or website URL.",
+        "url": "https://this-website-does-not-exist-12345.com",
+        "status_code": null,
+        "response_ms": null
+      }
+    ]
   }
 ]

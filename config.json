@@ -1,8 +1,17 @@
+
 {
     "min_free_percent": 20,
     "max_folder_mb": 500,
     "max_file_mb": 50,
     "folders": [
         "C:/Users/mahi kushwah/Downloads"
+    ],
+    "sites": [
+        "https://google.com",
+        "https://github.com",
+        "https://example.com",
+        "https://youtube.com",
+        "https://www.wikipedia.org",
+        "https://this-website-does-not-exist-12345.com"
     ]
 }
